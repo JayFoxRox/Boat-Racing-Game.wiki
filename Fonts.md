@@ -1,5 +1,3 @@
-# Fonts
-
 This game uses fonts.. no shit!
 
 # Format
