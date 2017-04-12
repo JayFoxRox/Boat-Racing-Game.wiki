@@ -7,4 +7,4 @@ We'll just abuse their format for our goals.
 
 ## How to create them
 
-The amazing fonts in `data/font` have been created using [fontbbuilder](https://github.com/andryblack/fontbuilder).
+The amazing fonts in `data/font` have been created using [fontbuilder](https://github.com/andryblack/fontbuilder).
