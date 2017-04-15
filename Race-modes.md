@@ -1,0 +1,31 @@
+- Normal mode
+  - Standard Race
+  - Preview events
+    - Faster boats than currently available
+    - Burning lap with unlimited attempts [flying start and then repeat rounds]
+  - Knock Out Grand-Prix [3 attempts total]
+    - at the end of each level
+    - ending with a long lap around all tracks?
+  - River-Rage
+    - Cause harm to others
+    - Crash as many boats as possible
+  - Select-a-track?
+    - Players can choose easy or hard route at intersections
+    - very strict timelimit for each checkpoint
+    - Must complete all routes in the end?
+    - FIXME: Lakes which are not reachable from the other parts of the world should be marked as special in the map selection or even be reserved for certain events?
+- Some kind of Crazy X [Crazy Taxi] mode:
+  - Pop-Balloons
+  - Go a full lap on high speed
+  - Make it through a wall of oncoming traffic [Crazy Taxi football minigame]
+  - Shoot your wreck as far as possible or through rings [Flatout style]
+  - Bring *something* from A to B [crazy-taxi minigame]
+  - Do math tasks and simon says [Outrun 2 girlfriend mode]
+  - Stay behind another boat
+  - Slalom [possibly like the first Driver parking garage mission?]
+  - Pull a wakeboarder through waves
+  - Stay between 2 (or more?) other boats and do not crash [no checkpoints]
+  - Drive a stunt formation with others where checkpoints with min/max deadline are very close to oncoming / crossing high speed boats
+    - [Possibly add fighter jets / planes too for effect]
+  - Some bowling mode with a long boat to force drifting
+  - Rampage (Hit a bungee jumper jumping from a bridge, nail down fishers, ...)
