@@ -1,0 +1,3 @@
+- Reference videos: https://www.youtube.com/watch?v=fqXdg6wYHF4
+- About engine RPM to sound http://www.nogripracing.com/forum/showthread.php?p=1146183
+- Swoosh sound effect from https://www.youtube.com/watch?v=dIuf8s8Z2fM
